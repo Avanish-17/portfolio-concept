@@ -433,25 +433,27 @@ export default function TestRigPortfolio() {
         )}
         <h1>Avi Pathak (Avanish Anand Pathak) — Test Rig PF-1 Portfolio</h1>
         <p>
-          QA Engineer / Full-Stack Developer / Game Testing · Cloud Gaming QA · MERN · AI/ML · Location: Pune, IN
+          QA Engineer / Full-Stack Developer / Game Testing · Cloud Gaming QA · MERN · AI/ML · Location: Jabalpur, Madhya Pradesh
         </p>
         <section aria-label="About Avi Pathak">
           <h2>About — Avanish Anand Pathak (Avi Pathak)</h2>
           <p>{SECTIONS.ABOUT.panelBody}</p>
           <p>
-            Education: B.Tech, Computer Science &amp; Engineering, SRIST / RGPV University, Jabalpur, graduating 2026.
+            Education: Bachelor of Technology, Computer Science, RGPV University (2022 – 2026).
           </p>
-          <p>Interests: gaming (the reason game QA fits me), design, video editing.</p>
           <small>HUD VALUES ARE SIMULATED</small>
         </section>
         <section aria-label="Experience">
           <h2>Experience</h2>
           <ul>
             <li>
-              <strong>GlobalStep, Pune</strong> — Test Engineer (since Jul 2026). Tests games streamed over cloud, OTT platforms and TV. Work includes functional, regression, ad-hoc and monkey testing, plus bug reporting and reproduction.
+              <strong>GlobalStep</strong> — Test Engineer (Jul 2026 – Present). Perform functionality testing for a leading global streaming client&apos;s cloud gaming platform across web, cloud, TV, and mobile devices; execute test cycles and maintain test cases in TestRail; identify, log, and triage bugs in Jira.
             </li>
             <li>
-              <strong>Mech Buddy</strong> — Graphic Designer Intern (Feb – Apr 2025) and Video Editor Intern (Dec 2023 – Jan 2024).
+              <strong>Mech Buddy</strong> — Graphic Designer &amp; UI/UX Designer Intern (Feb 2025). Designed intuitive UI/UX layouts, wireframes, and prototypes; created graphic assets, banners, and visual content; collaborated with developers and content teams.
+            </li>
+            <li>
+              <strong>Mech Buddy</strong> — Content Editor Intern (Dec 2023). Created, edited, and optimized technical and educational content; conducted research and structured content for consistency.
             </li>
           </ul>
         </section>
@@ -460,18 +462,27 @@ export default function TestRigPortfolio() {
           <article>
             <h3>AI-Powered Resume Analyzer &amp; Job Matcher</h3>
             <p>
-              MERN stack (MongoDB, Redis, Express.js, Node.js, React), Docker, OpenAI API integration.
+              Node.js, Express.js, MongoDB, Redis, OpenAI API, Docker — Scalable MVC backend with resume parsing, job matching algorithm, AI-driven feedback for skill extraction/scoring, JWT authentication, Redis caching, MongoDB analytics, and Dockerized deployment.
             </p>
           </article>
+          {optionalProjects.map((proj, idx) => (
+            <article key={idx}>
+              <h3>{proj.name}</h3>
+              <p>
+                {proj.stack} — {proj.description}
+              </p>
+            </article>
+          ))}
         </section>
         <section aria-label="Skills">
           <h2>Skills &amp; Stack</h2>
           <p>
-            Stack: JavaScript, Node.js, Express.js, React, MongoDB, Python, Docker, Git, REST APIs, Figma. Studying: Java, Python for data science, AI/ML.
+            Languages: Java, Python, JavaScript. Frameworks &amp; Libraries: FastAPI, React.js. Databases: MongoDB, MySQL. Backend Technologies: Node.js, Express.js, RESTful API, Figma, WebSockets, Microservice. DevOps &amp; Tools: Docker, Git, Postman, Docker Hub, AWS Basics, Git/GitHub. Core Competencies: Full-Stack Development, Data Structures &amp; Algorithms (DSA), API Integration, Backend Optimization. Libraries/ML: NumPy, Pandas, Scikit-learn, TensorFlow, PyTorch. Testing &amp; QA: Functionality Testing, Manual &amp; Regression Testing, Cross-Platform Testing, TestRail, Jira.
           </p>
         </section>
         <section aria-label="Contact">
           <h2>Contact</h2>
+          <p>Phone: {FILL_CONFIG.PHONE}</p>
           <p>Email: {FILL_CONFIG.EMAIL}</p>
           <p>GitHub: {FILL_CONFIG.GITHUB_URL}</p>
           <p>LinkedIn: {FILL_CONFIG.LINKEDIN_URL}</p>
@@ -609,6 +620,7 @@ export default function TestRigPortfolio() {
                   </div>
                   <a
                     href={FILL_CONFIG.RESUME_PDF_URL}
+                    download="Avanish_Anand_Pathak_Resume.pdf"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="px-[0.9rem] py-[0.35rem] text-[0.92rem] font-semibold tracking-[0.08em] text-[#5b4bff] bg-white/90 border border-[#5b4bff]/40 rounded-[0.35rem] hover:bg-[#5b4bff] hover:text-white transition-colors focus-visible:outline-2 focus-visible:outline-[#5b4bff] whitespace-nowrap"
@@ -712,7 +724,7 @@ export default function TestRigPortfolio() {
               </div>
               <div className="flex items-center justify-between">
                 <span className="text-[#5b6f8a]">LOCATION</span>
-                <span className="font-semibold text-[#0f1b2d]">PUNE · IN</span>
+                <span className="font-semibold text-[#0f1b2d]">JABALPUR · IN</span>
               </div>
             </div>
           </header>
@@ -874,7 +886,7 @@ export default function TestRigPortfolio() {
               <div className="hud-card p-[1.05rem] flex flex-col justify-between">
                 <div className="flex items-center justify-between text-[0.92rem] tracking-[0.12em] mb-[0.45rem]">
                   <span className="font-semibold text-[#0f1b2d]">STACK 03</span>
-                  <span className="text-[#5b6f8a]">FILL_CONFIG LEVELS</span>
+                  <span className="text-[#5b6f8a]">STACK LEVELS</span>
                 </div>
                 <div className="space-y-[0.36rem]">
                   {Object.entries(FILL_CONFIG.STACK_LEVELS).map(
@@ -950,41 +962,44 @@ export default function TestRigPortfolio() {
 
                   {/* Contact Section Links & Copy Email Button */}
                   {activeSection.id === 'CONTACT' && (
-                    <div className="mt-[0.85rem] pt-[0.75rem] border-t border-[#d8e2ef] flex flex-wrap items-center gap-[0.65rem]">
-                      <button
-                        type="button"
-                        onClick={handleCopyEmail}
-                        className="px-[0.95rem] py-[0.42rem] text-[0.92rem] font-semibold tracking-[0.08em] bg-[#5b4bff] text-white rounded-[0.35rem] hover:bg-[#493ae8] transition-colors cursor-pointer focus-visible:outline-2 focus-visible:outline-[#0f1b2d]"
-                      >
-                        {copiedEmail ? 'COPIED' : 'COPY EMAIL'}
-                      </button>
-                      <a
-                        href={FILL_CONFIG.GITHUB_URL}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="px-[0.85rem] py-[0.42rem] text-[0.92rem] font-medium text-[#0f1b2d] bg-[#f4f7fb] border border-[#d8e2ef] rounded-[0.35rem] hover:border-[#5b4bff] transition-colors"
-                      >
-                        GITHUB ↗
-                      </a>
-                      <a
-                        href={FILL_CONFIG.LINKEDIN_URL}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="px-[0.85rem] py-[0.42rem] text-[0.92rem] font-medium text-[#0f1b2d] bg-[#f4f7fb] border border-[#d8e2ef] rounded-[0.35rem] hover:border-[#5b4bff] transition-colors"
-                      >
-                        LINKEDIN ↗
-                      </a>
-                      <a
-                        href={FILL_CONFIG.RESUME_PDF_URL}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="px-[0.85rem] py-[0.42rem] text-[0.92rem] font-medium text-[#0f1b2d] bg-[#f4f7fb] border border-[#d8e2ef] rounded-[0.35rem] hover:border-[#5b4bff] transition-colors"
-                      >
-                        RESUME PDF ↗
-                      </a>
-                      <span className="text-[0.86rem] text-[#5b6f8a] ml-auto">
-                        {FILL_CONFIG.EMAIL}
-                      </span>
+                    <div className="mt-[0.85rem] pt-[0.75rem] border-t border-[#d8e2ef] space-y-[0.55rem]">
+                      <div className="flex flex-wrap items-center gap-[0.6rem]">
+                        <button
+                          type="button"
+                          onClick={handleCopyEmail}
+                          className="px-[0.95rem] py-[0.42rem] text-[0.92rem] font-semibold tracking-[0.08em] bg-[#5b4bff] text-white rounded-[0.35rem] hover:bg-[#493ae8] transition-colors cursor-pointer focus-visible:outline-2 focus-visible:outline-[#0f1b2d]"
+                        >
+                          {copiedEmail ? 'COPIED' : 'COPY EMAIL'}
+                        </button>
+                        <a
+                          href={FILL_CONFIG.GITHUB_URL}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="px-[0.85rem] py-[0.42rem] text-[0.92rem] font-medium text-[#0f1b2d] bg-[#f4f7fb] border border-[#d8e2ef] rounded-[0.35rem] hover:border-[#5b4bff] transition-colors"
+                        >
+                          GITHUB ↗
+                        </a>
+                        <a
+                          href={FILL_CONFIG.LINKEDIN_URL}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="px-[0.85rem] py-[0.42rem] text-[0.92rem] font-medium text-[#0f1b2d] bg-[#f4f7fb] border border-[#d8e2ef] rounded-[0.35rem] hover:border-[#5b4bff] transition-colors"
+                        >
+                          LINKEDIN ↗
+                        </a>
+                        <a
+                          href={FILL_CONFIG.RESUME_PDF_URL}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="px-[0.85rem] py-[0.42rem] text-[0.92rem] font-medium text-[#0f1b2d] bg-[#f4f7fb] border border-[#d8e2ef] rounded-[0.35rem] hover:border-[#5b4bff] transition-colors"
+                        >
+                          RESUME PDF ↗
+                        </a>
+                      </div>
+                      <div className="flex flex-wrap items-center justify-between gap-[0.6rem] text-[0.84rem] text-[#5b6f8a]">
+                        <span>{FILL_CONFIG.EMAIL}</span>
+                        <span>{FILL_CONFIG.PHONE}</span>
+                      </div>
                     </div>
                   )}
 
@@ -1077,10 +1092,10 @@ export default function TestRigPortfolio() {
                       Test Engineer · GlobalStep
                     </div>
                     <div className="text-[#0f1b2d] truncate">
-                      LOC: Pune, IN (SRIST &apos;26)
+                      LOC: Jabalpur, MP (RGPV &apos;26)
                     </div>
                     <div className="text-[#5b4bff] font-medium truncate">
-                      AVAIL: {FILL_CONFIG.AVAILABILITY}
+                      TEL: {FILL_CONFIG.PHONE}
                     </div>
                   </div>
                 </div>

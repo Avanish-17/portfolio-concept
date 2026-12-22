@@ -1,37 +1,37 @@
 // ============================================================================
-// [FILL] PLACEHOLDER CONSTANTS — FILL THESE BEFORE DEPLOYING
-// Never invent facts, links or numbers.
+// CONTACT & PORTFOLIO CONFIGURATION (populated from Avanish_resume_updated.pdf)
 // ============================================================================
 export const FILL_CONFIG = {
-  EMAIL: '[FILL: email]',
-  GITHUB_URL: '[FILL: GitHub URL]',
-  LINKEDIN_URL: '[FILL: LinkedIn URL]',
-  RESUME_PDF_URL: '[FILL: resume PDF URL]',
-  AVAILABILITY: '[FILL]',
-  // [FILL: 0–100] — bar levels per skill group (default to honest values to confirm)
+  EMAIL: 'avanishanandpathak17@gmail.com',
+  PHONE: '+91-7879353714',
+  GITHUB_URL: 'https://github.com/Avanish-17',
+  LINKEDIN_URL: 'https://www.linkedin.com/in/avanishanandpathak',
+  RESUME_PDF_URL: '/assets/aistudio/Avanish_resume_updated_6b871451.pdf',
+  AVAILABILITY: 'Jabalpur, MP · GlobalStep',
+  // Simulated HUD display bars for the QA bench telemetry card
   STACK_LEVELS: {
-    'JS/NODE': 88, // [FILL: 0–100]
-    REACT: 86, // [FILL: 0–100]
-    MONGO: 82, // [FILL: 0–100]
-    PYTHON: 76, // [FILL: 0–100]
-    DOCKER: 74, // [FILL: 0–100]
-    FIGMA: 80, // [FILL: 0–100]
-    TESTING: 94, // [FILL: 0–100]
-    JAVA: 68, // [FILL: 0–100]
+    'JS/NODE': 88,
+    REACT: 86,
+    MONGO: 82,
+    PYTHON: 76,
+    DOCKER: 74,
+    FIGMA: 80,
+    TESTING: 94,
+    JAVA: 68,
   } as Record<string, number>,
-  // Optional project slots 2 and 3: [FILL] (name, one-line description, stack, link).
-  // If left empty, hide the slot, do not show "coming soon".
+  // Optional project slots 2 and 3. Empty slots stay hidden.
   PROJECT_SLOT_2: {
-    name: '', // [FILL]
-    description: '', // [FILL]
-    stack: '', // [FILL]
-    link: '', // [FILL]
+    name: 'Project Management Backend System',
+    description:
+      'Scalable MVC REST API with JWT/bcrypt RBAC, project creation, task assignment, status tracking, and Dockerized deployment.',
+    stack: 'Node.js, Express.js, MongoDB, Docker',
+    link: '',
   },
   PROJECT_SLOT_3: {
-    name: '', // [FILL]
-    description: '', // [FILL]
-    stack: '', // [FILL]
-    link: '', // [FILL]
+    name: '',
+    description: '',
+    stack: '',
+    link: '',
   },
 };
 
@@ -117,7 +117,7 @@ export const SECTIONS: Record<SectionId, SectionContent> = {
     detailLine:
       'Procedural controller test rig. Scrub the 30s timeline or select any assembly.',
     panelBody:
-      'Avanish Anand Pathak (Avi Pathak) — Test Engineer at GlobalStep, Pune, testing cloud-streamed games, OTT platforms and TV builds alongside full-stack MERN development.',
+      'Avanish Anand Pathak (Avi Pathak) — Test Engineer at GlobalStep with hands-on experience in functionality, regression, and cross-platform cloud gaming QA using TestRail and Jira, complemented by full-stack MERN, Python, and FastAPI skills.',
     labels: [
       {
         id: 'lbl-hero-1',
@@ -128,15 +128,15 @@ export const SECTIONS: Record<SectionId, SectionContent> = {
       },
       {
         id: 'lbl-hero-2',
-        title: 'GLOBALSTEP · PUNE',
-        sub: 'CLOUD GAMING · OTT · TV QA',
+        title: 'GLOBALSTEP',
+        sub: 'WEB · CLOUD · TV · MOBILE QA',
         anchorKey: 'topShell',
         screenOffset: [145, -80],
       },
       {
         id: 'lbl-hero-3',
-        title: 'MERN + AI/ML',
-        sub: 'B.TECH CSE · SRIST / RGPV 2026',
+        title: 'MERN · FASTAPI · ML',
+        sub: 'B.TECH CS · RGPV 2022–2026',
         anchorKey: 'stickLeft',
         screenOffset: [-155, 75],
       },
@@ -165,9 +165,9 @@ export const SECTIONS: Record<SectionId, SectionContent> = {
     title: 'ABOUT',
     kicker: 'ASSEMBLY 01 · CLAMSHELL ENCLOSURE',
     detailLine:
-      'Test Engineer on cloud gaming applications & B.Tech CSE graduate (2026).',
+      'Test Engineer on cloud gaming platforms & B.Tech CS graduate (RGPV, 2022–2026).',
     panelBody:
-      'I am Avanish Anand Pathak (Avi Pathak), a Test Engineer at GlobalStep, Pune, and B.Tech CSE student at SRIST / RGPV University, Jabalpur (graduating 2026). Gaming is why game QA fits me: I break, inspect and verify interactive systems, and build full-stack web apps.',
+      'Test Engineer with hands-on experience in functionality, regression, and cross-platform testing for cloud gaming applications, using TestRail and Jira. Complemented by full-stack development skills (MERN, Python, FastAPI) and a UI/UX design background, focused on building AI-driven, production-ready applications.',
     footerNote: 'HUD VALUES ARE SIMULATED',
     labels: [
       {
@@ -179,22 +179,22 @@ export const SECTIONS: Record<SectionId, SectionContent> = {
       },
       {
         id: 'lbl-about-2',
-        title: 'B.TECH CSE · 2026',
-        sub: 'SRIST / RGPV UNIV · JABALPUR',
+        title: 'B.TECH CS · 2022–2026',
+        sub: 'RGPV UNIVERSITY · JABALPUR',
         anchorKey: 'glassWindow',
         screenOffset: [145, -85],
       },
       {
         id: 'lbl-about-3',
-        title: 'INTERESTS',
-        sub: 'GAMING · DESIGN · VIDEO EDITING',
+        title: 'QA TOOLCHAIN',
+        sub: 'TESTRAIL · JIRA · CROSS-PLATFORM',
         anchorKey: 'bottomShell',
         screenOffset: [-150, 85],
       },
       {
         id: 'lbl-about-4',
-        title: 'QA + DEV FOCUS',
-        sub: 'CLOUD GAMING · MERN · AI/ML',
+        title: 'DEV + AI FOCUS',
+        sub: 'MERN · PYTHON · FASTAPI · UI/UX',
         anchorKey: 'batteryUnit',
         screenOffset: [150, 75],
       },
@@ -203,12 +203,12 @@ export const SECTIONS: Record<SectionId, SectionContent> = {
       {
         id: 'QA-201',
         severity: 'PASS',
-        summary: 'B.Tech CSE curriculum & capstone deliverables verified (RGPV 2026)',
+        summary: 'B.Tech Computer Science deliverables verified (RGPV 2022–2026)',
       },
       {
         id: 'QA-202',
         severity: 'PASS',
-        summary: 'Cross-device input mapping validated across TV, OTT & cloud clients',
+        summary: 'Cross-platform input mapping validated across web, cloud, TV & mobile',
       },
       {
         id: 'QA-203',
@@ -223,13 +223,13 @@ export const SECTIONS: Record<SectionId, SectionContent> = {
     title: 'EXPERIENCE',
     kicker: 'ASSEMBLY 02 · MAIN LOGIC BOARD & SILICON',
     detailLine:
-      'GlobalStep (Jul 2026–Present) · Mech Buddy (Dec 2023–Jan 2024, Feb–Apr 2025).',
+      'GlobalStep (Jul 2026–Present) · Mech Buddy (Dec 2023, Feb 2025).',
     panelBody:
-      'Test Engineer at GlobalStep, Pune (since Jul 2026): testing games streamed over cloud, OTT platforms and TV via functional, regression, ad-hoc and monkey testing, plus bug reporting and reproduction. Earlier at Mech Buddy: Video Editor intern (Dec 2023–Jan 2024) and Graphic Designer intern (Feb–Apr 2025).',
+      'Test Engineer at GlobalStep (Jul 2026–Present): functionality testing for a cloud gaming platform across web, cloud, TV, and mobile; test cycles and case maintenance in TestRail; bug logging and triage in Jira. Earlier at Mech Buddy: Graphic & UI/UX Designer Intern (Feb 2025) and Content Editor Intern (Dec 2023).',
     labels: [
       {
         id: 'lbl-exp-1',
-        title: 'GLOBALSTEP · PUNE',
+        title: 'GLOBALSTEP',
         sub: 'TEST ENGINEER · JUL 2026–PRESENT',
         anchorKey: 'chipGlobalStep',
         screenOffset: [-165, -85],
@@ -237,21 +237,21 @@ export const SECTIONS: Record<SectionId, SectionContent> = {
       {
         id: 'lbl-exp-2',
         title: 'MECH BUDDY',
-        sub: 'GRAPHIC DESIGNER · FEB–APR 2025',
+        sub: 'GRAPHIC & UI/UX · FEB 2025',
         anchorKey: 'chipMechBuddy',
         screenOffset: [155, -80],
       },
       {
         id: 'lbl-exp-3',
         title: 'MECH BUDDY',
-        sub: 'VIDEO EDITOR · DEC 2023–JAN 2024',
+        sub: 'CONTENT EDITOR · DEC 2023',
         anchorKey: 'pcbTraces',
         screenOffset: [-155, 85],
       },
       {
         id: 'lbl-exp-4',
-        title: 'QA METHODOLOGY',
-        sub: 'FUNCTIONAL · REGRESSION · MONKEY',
+        title: 'QA WORKFLOW',
+        sub: 'TESTRAIL · JIRA · CROSS-PLATFORM',
         anchorKey: 'ledCluster',
         screenOffset: [155, 80],
       },
@@ -260,17 +260,17 @@ export const SECTIONS: Record<SectionId, SectionContent> = {
       {
         id: 'QA-301',
         severity: 'PASS',
-        summary: 'Regression suite executed on cloud-streamed build across TV/OTT endpoints',
+        summary: 'TestRail cycles executed across web, cloud, TV & mobile builds',
       },
       {
         id: 'QA-302',
         severity: 'FAIL',
-        summary: 'Monkey test uncovered desync on rapid controller reconnect during stream',
+        summary: 'Regression pass logged desync issue in Jira for pre-release triage',
       },
       {
         id: 'QA-303',
         severity: 'PASS',
-        summary: 'Bug reproduction steps isolated with deterministic frame-accurate logs',
+        summary: 'Test case suite updated & maintained across cross-platform flows',
       },
     ],
   },
@@ -280,28 +280,28 @@ export const SECTIONS: Record<SectionId, SectionContent> = {
     title: 'PROJECTS',
     kicker: 'ASSEMBLY 03 · DUAL HALL-EFFECT THUMBSTICKS',
     detailLine:
-      'Flagship: AI-Powered Resume Analyzer & Job Matcher (MERN, Redis, Docker, OpenAI API).',
+      'Resume Analyzer & Job Matcher · Project Management Backend System.',
     panelBody:
-      'AI-Powered Resume Analyzer & Job Matcher: full-stack MERN application (MongoDB, Redis, Express.js, Node.js, React) containerized with Docker and integrated with the OpenAI API for automated resume parsing, skill-gap scoring and role matching.',
+      'AI-Powered Resume Analyzer & Job Matcher (Node.js, Express.js, MongoDB, Redis, OpenAI API, Docker): scalable MVC backend with resume parsing, job matching, AI feedback scoring, JWT auth, Redis caching, and MongoDB analytics.',
     labels: [
       {
         id: 'lbl-proj-1',
         title: 'RESUME ANALYZER & JOB MATCHER',
-        sub: 'MERN · REDIS · DOCKER · OPENAI API',
+        sub: 'NODE · MONGO · REDIS · OPENAI · DOCKER',
         anchorKey: 'stickLeft',
         screenOffset: [-170, -90],
       },
       {
         id: 'lbl-proj-2',
-        title: 'BACKEND PIPELINE',
-        sub: 'NODE.JS · EXPRESS · MONGODB · REDIS',
+        title: 'PROJECT MGMT BACKEND',
+        sub: 'NODE · EXPRESS · MONGO · RBAC · DOCKER',
         anchorKey: 'stickRight',
         screenOffset: [160, -80],
       },
       {
         id: 'lbl-proj-3',
-        title: 'CONTAINERIZED DEPLOY',
-        sub: 'DOCKER · REST APIS · REACT UI',
+        title: 'MVC & CONTAINER DEPLOY',
+        sub: 'JWT · BCRYPT · REDIS CACHE · DOCKER',
         anchorKey: 'bodyCenter',
         screenOffset: [150, 80],
       },
@@ -310,12 +310,12 @@ export const SECTIONS: Record<SectionId, SectionContent> = {
       {
         id: 'QA-401',
         severity: 'PASS',
-        summary: 'Redis cache layer reduced repeated job-match query latency on MERN API',
+        summary: 'Redis cache layer & MongoDB analytics verified on MVC backend',
       },
       {
         id: 'QA-402',
         severity: 'PASS',
-        summary: 'Docker multi-container build verified for Node/Express/MongoDB services',
+        summary: 'JWT + bcrypt RBAC & Dockerized deployment checks passing',
       },
       {
         id: 'QA-403',
@@ -330,35 +330,35 @@ export const SECTIONS: Record<SectionId, SectionContent> = {
     title: 'SKILLS',
     kicker: 'ASSEMBLY 04 · ACTUATION CLUSTER & D-PAD',
     detailLine:
-      'Core stack: JS, Node.js, Express.js, React, MongoDB, Python, Docker, Git, REST APIs, Figma.',
+      'Java, Python, JS · React, FastAPI, Node, Express · MongoDB, MySQL · Docker, TestRail, Jira.',
     panelBody:
-      'Production stack: JavaScript, Node.js, Express.js, React, MongoDB, Python, Docker, Git, REST APIs and Figma. Currently studying: Java, Python for data science and AI/ML.',
+      'Languages: Java, Python, JavaScript. Frameworks & Backend: FastAPI, React.js, Node.js, Express.js, REST API, WebSockets, Microservice, Figma. Data & DevOps: MongoDB, MySQL, Docker, Git/GitHub, Postman, Docker Hub, AWS Basics. ML & QA: NumPy, Pandas, Scikit-learn, TensorFlow, PyTorch, TestRail, Jira.',
     labels: [
       {
         id: 'lbl-skill-1',
-        title: 'KEYCAPS: JS · REACT · NODE · PY',
-        sub: 'FULL-STACK & SCRIPTING CORE',
+        title: 'LANGUAGES & FRAMEWORKS',
+        sub: 'JAVA · PYTHON · JS · REACT · FASTAPI',
         anchorKey: 'btnCluster',
         screenOffset: [165, -85],
       },
       {
         id: 'lbl-skill-2',
-        title: 'D-PAD: DOCKER · GIT · MONGO · FIGMA',
-        sub: 'DEVOPS · DATA · INTERFACE DESIGN',
+        title: 'DATA, DEVOPS & DESIGN',
+        sub: 'MONGO · MYSQL · DOCKER · AWS · FIGMA',
         anchorKey: 'dpadCluster',
         screenOffset: [-165, -85],
       },
       {
         id: 'lbl-skill-3',
-        title: 'STUDYING',
-        sub: 'JAVA · PYTHON DATA SCIENCE · AI/ML',
+        title: 'ML & CORE CS',
+        sub: 'NUMPY · PANDAS · SKLEARN · TF · PYTORCH',
         anchorKey: 'pcbTraces',
         screenOffset: [-155, 85],
       },
       {
         id: 'lbl-skill-4',
-        title: 'QA & API TESTING',
-        sub: 'REST APIS · REGRESSION · BUG REPRO',
+        title: 'TESTING & QA',
+        sub: 'TESTRAIL · JIRA · CROSS-PLATFORM · DSA',
         anchorKey: 'topShell',
         screenOffset: [155, 80],
       },
@@ -367,17 +367,17 @@ export const SECTIONS: Record<SectionId, SectionContent> = {
       {
         id: 'QA-501',
         severity: 'PASS',
-        summary: 'REST API contract & schema assertions passing across Express routes',
+        summary: 'RESTful API & WebSocket contracts verified across Postman suites',
       },
       {
         id: 'QA-502',
         severity: 'PASS',
-        summary: 'React UI state transitions & Figma design tokens verified at 1080p',
+        summary: 'React.js UI flows & Figma design prototypes aligned cleanly',
       },
       {
         id: 'QA-503',
         severity: 'PASS',
-        summary: 'Python data-science & AI/ML study notebooks validated in local env',
+        summary: 'Cross-platform manual & regression passes tracked in TestRail/Jira',
       },
     ],
   },
@@ -387,21 +387,21 @@ export const SECTIONS: Record<SectionId, SectionContent> = {
     title: 'CONTACT',
     kicker: 'ASSEMBLY 05 · TELEMETRY LINK & USB-C BUS',
     detailLine:
-      'Pune, India · Direct links for Email, GitHub, LinkedIn and Resume PDF.',
+      'Jabalpur, Madhya Pradesh · +91-7879353714 · Email, GitHub, LinkedIn & Resume PDF.',
     panelBody:
-      'Ready to connect regarding QA engineering, game testing, or full-stack development opportunities. Use the links below to copy my email, inspect repositories on GitHub, connect on LinkedIn or download my resume PDF.',
+      'Available to connect on QA engineering, cloud gaming testing, or full-stack backend roles. Copy my email, browse repositories on GitHub, connect on LinkedIn, or view and download my updated resume PDF below.',
     labels: [
       {
         id: 'lbl-con-1',
         title: 'USB-C TELEMETRY BUS',
-        sub: 'DIRECT CONTACT & LINKS ACTIVE',
+        sub: 'EMAIL · GITHUB · LINKEDIN · RESUME',
         anchorKey: 'usbPlug',
         screenOffset: [-160, -85],
       },
       {
         id: 'lbl-con-2',
-        title: 'LOCATION · PUNE, IN',
-        sub: 'GLOBALSTEP QA · SRIST 2026',
+        title: 'JABALPUR · MP, IN',
+        sub: '+91-7879353714 · RGPV 2022–2026',
         anchorKey: 'cableSleeve',
         screenOffset: [160, -75],
       },
@@ -415,7 +415,7 @@ export const SECTIONS: Record<SectionId, SectionContent> = {
       {
         id: 'QA-602',
         severity: 'PASS',
-        summary: 'Clipboard copy handler & external anchor attributes verified',
+        summary: 'Resume PDF asset linked & clipboard copy handler verified',
       },
       {
         id: 'QA-603',

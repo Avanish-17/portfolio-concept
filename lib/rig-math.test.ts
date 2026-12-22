@@ -67,11 +67,15 @@ test('pass-rate is monotonic across tour from 0s to 29.5s', () => {
   assert.equal(hud(29.5).passRate, 100);
 });
 
-test('FILL_CONFIG placeholders are preserved and About panel has HUD VALUES ARE SIMULATED note', () => {
-  assert.equal(FILL_CONFIG.EMAIL, '[FILL: email]');
-  assert.equal(FILL_CONFIG.GITHUB_URL, '[FILL: GitHub URL]');
-  assert.equal(FILL_CONFIG.LINKEDIN_URL, '[FILL: LinkedIn URL]');
-  assert.equal(FILL_CONFIG.RESUME_PDF_URL, '[FILL: resume PDF URL]');
-  assert.equal(FILL_CONFIG.AVAILABILITY, '[FILL]');
+test('FILL_CONFIG contains resume contact/project details and About panel has HUD VALUES ARE SIMULATED note', () => {
+  assert.equal(FILL_CONFIG.EMAIL, 'avanishanandpathak17@gmail.com');
+  assert.equal(FILL_CONFIG.PHONE, '+91-7879353714');
+  assert.equal(FILL_CONFIG.GITHUB_URL, 'https://github.com/Avanish-17');
+  assert.equal(FILL_CONFIG.LINKEDIN_URL, 'https://www.linkedin.com/in/avanishanandpathak');
+  assert.equal(
+    FILL_CONFIG.RESUME_PDF_URL,
+    '/assets/aistudio/Avanish_resume_updated_6b871451.pdf'
+  );
+  assert.equal(FILL_CONFIG.PROJECT_SLOT_2.name, 'Project Management Backend System');
   assert.equal(SECTIONS.ABOUT.footerNote, 'HUD VALUES ARE SIMULATED');
 });

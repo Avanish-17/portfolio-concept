@@ -42,7 +42,7 @@ const personJsonLd = {
   },
   alumniOf: {
     '@type': 'CollegeOrUniversity',
-    name: 'SRIST / RGPV University, Jabalpur',
+    name: 'RGPV University, Jabalpur',
   },
   sameAs: [FILL_CONFIG.GITHUB_URL, FILL_CONFIG.LINKEDIN_URL],
 };

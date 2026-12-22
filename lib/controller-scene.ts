@@ -603,7 +603,7 @@ export function createControllerRigScene(
 
   const chipMechBuddy = buildQfpChip(
     'MECH BUDDY',
-    '2023–24 · FEB–APR 25',
+    'DEC 2023 · FEB 2025',
     0.38,
     -0.08
   );
