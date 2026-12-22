@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+html {
+  font-size: min(0.78125vw, 1.3889vh);
+  background: linear-gradient(180deg, #f4f7fb 0%, #e6edf6 100%);
+  color: #0f1b2d;
+  font-family: 'JetBrains Mono', monospace;
+  -webkit-font-smoothing: antialiased;
+}
+
+@media (max-width: 820px) {
+  html {
+    font-size: 9.5px;
+  }
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  width: 100vw;
+  height: 100vh;
+  background: linear-gradient(180deg, #f4f7fb 0%, #e6edf6 100%);
+  color: #0f1b2d;
+  user-select: none;
+}
+
+.font-display {
+  font-family: 'Inter', sans-serif;
+}
+
+.font-mono-tech {
+  font-family: 'JetBrains Mono', monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.hud-card {
+  background: rgba(255, 255, 255, 0.84);
+  border: 1px solid #d8e2ef;
+  border-radius: 0.6rem;
+  box-shadow: 0 0.4rem 1.6rem rgba(15, 27, 45, 0.04);
+}
+
+/* Clip-path wipe animation for section detail panel */
+@keyframes panelWipeIn {
+  0% {
+    clip-path: inset(0 100% 0 0);
+  }
+  100% {
+    clip-path: inset(0 0% 0 0);
+  }
+}
+
+.panel-wipe {
+  animation: panelWipeIn 260ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .panel-wipe {
+    animation: none;
+    clip-path: none;
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Avi Pathak — Test Rig PF-1",
+  "description": "Portfolio of Avi Pathak, test engineer and full-stack developer. A game controller you can take apart, built live in three.js.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
