@@ -3,21 +3,21 @@ import './globals.css';
 import { FILL_CONFIG } from '@/lib/rig-math';
 
 export const metadata: Metadata = {
-  title: 'Avi Pathak — Test Rig PF-1',
+  title: 'Avanish Anand Pathak',
   description:
-    'Portfolio of Avi Pathak, test engineer and full-stack developer. A game controller you can take apart, built live in three.js.',
+    'Portfolio of Avanish Anand Pathak, test engineer and full-stack developer. A game controller you can take apart, built live in three.js.',
   openGraph: {
-    title: 'Avi Pathak — Test Rig PF-1',
+    title: 'Avanish Anand Pathak',
     description:
-      'Portfolio of Avi Pathak, test engineer and full-stack developer. A game controller you can take apart, built live in three.js.',
+      'Portfolio of Avanish Anand Pathak, test engineer and full-stack developer. A game controller you can take apart, built live in three.js.',
     type: 'website',
-    siteName: 'Avi Pathak — Test Rig PF-1',
+    siteName: 'Avanish Anand Pathak',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Avi Pathak — Test Rig PF-1',
+    title: 'Avanish Anand Pathak',
     description:
-      'Portfolio of Avi Pathak, test engineer and full-stack developer. A game controller you can take apart, built live in three.js.',
+      'Portfolio of Avanish Anand Pathak, test engineer and full-stack developer. A game controller you can take apart, built live in three.js.',
   },
 };
 
@@ -29,7 +29,6 @@ const personJsonLd = {
   '@context': 'https://schema.org',
   '@type': 'Person',
   name: 'Avanish Anand Pathak',
-  alternateName: 'Avi Pathak',
   jobTitle: 'Test Engineer & Full-Stack Developer',
   worksFor: {
     '@type': 'Organization',

@@ -431,12 +431,12 @@ export default function TestRigPortfolio() {
             STATIC QA BENCH MODE — Interactive 3D WebGL viewport is unavailable on this device; displaying complete portfolio specifications below.
           </div>
         )}
-        <h1>Avi Pathak (Avanish Anand Pathak) — Test Rig PF-1 Portfolio</h1>
+        <h1>Avanish Anand Pathak — Test Rig PF-1 Portfolio</h1>
         <p>
           QA Engineer / Full-Stack Developer / Game Testing · Cloud Gaming QA · MERN · AI/ML · Location: Jabalpur, Madhya Pradesh
         </p>
-        <section aria-label="About Avi Pathak">
-          <h2>About — Avanish Anand Pathak (Avi Pathak)</h2>
+        <section aria-label="About Avanish Anand Pathak">
+          <h2>About — Avanish Anand Pathak</h2>
           <p>{SECTIONS.ABOUT.panelBody}</p>
           <p>
             Education: Bachelor of Technology, Computer Science, RGPV University (2022 – 2026).
@@ -610,26 +610,26 @@ export default function TestRigPortfolio() {
               </div>
 
               {/* Header text & Resume Action */}
-              <div className="flex flex-col justify-between min-w-0 flex-1">
-                <div className="text-[0.95rem] tracking-[0.12em] text-[#5b6f8a] font-medium truncate">
+              <div className="flex flex-col justify-between min-w-0 flex-1 h-[7rem] max-[820px]:h-auto">
+                <div className="text-[0.9rem] tracking-[0.1em] text-[#5b6f8a] font-medium truncate">
                   QA ENGINEER / FULL-STACK DEVELOPER / GAME TESTING
                 </div>
-                <div className="flex items-center gap-[1rem] mt-[0.15rem] flex-wrap">
-                  <div className="font-display font-bold text-[2.5rem] max-[820px]:text-[2.0rem] leading-[1.08] tracking-[-0.02em] text-[#0f1b2d] whitespace-nowrap">
-                    Avi <span className="text-[#5b4bff] font-bold">/</span> Pathak
+                <div className="font-display font-bold text-[2.2rem] max-[820px]:text-[1.65rem] leading-[1.08] tracking-[-0.02em] text-[#0f1b2d] whitespace-nowrap truncate">
+                  Avanish Anand <span className="text-[#5b4bff] font-bold">/</span> Pathak
+                </div>
+                <div className="flex items-center justify-between gap-[0.7rem] flex-wrap">
+                  <div className="text-[0.92rem] tracking-[0.1em] text-[#0f1b2d] font-medium truncate">
+                    CLOUD GAMING QA · MERN · AI/ML
                   </div>
                   <a
                     href={FILL_CONFIG.RESUME_PDF_URL}
                     download="Avanish_Anand_Pathak_Resume.pdf"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="px-[0.9rem] py-[0.35rem] text-[0.92rem] font-semibold tracking-[0.08em] text-[#5b4bff] bg-white/90 border border-[#5b4bff]/40 rounded-[0.35rem] hover:bg-[#5b4bff] hover:text-white transition-colors focus-visible:outline-2 focus-visible:outline-[#5b4bff] whitespace-nowrap"
+                    className="px-[0.75rem] py-[0.26rem] text-[0.84rem] font-semibold tracking-[0.08em] text-[#5b4bff] bg-white/90 border border-[#5b4bff]/40 rounded-[0.35rem] hover:bg-[#5b4bff] hover:text-white transition-colors focus-visible:outline-2 focus-visible:outline-[#5b4bff] whitespace-nowrap shrink-0"
                   >
                     DOWNLOAD RESUME
                   </a>
-                </div>
-                <div className="text-[1.0rem] tracking-[0.12em] text-[#0f1b2d] font-medium mt-[0.2rem] truncate">
-                  CLOUD GAMING QA · MERN · AI/ML
                 </div>
               </div>
             </div>
@@ -1085,8 +1085,8 @@ export default function TestRigPortfolio() {
                   </div>
 
                   <div className="min-w-0 flex-1 text-[0.86rem] space-y-[0.18rem]">
-                    <div className="font-display font-bold text-[1.25rem] text-[#0f1b2d] truncate">
-                      Avi Pathak
+                    <div className="font-display font-bold text-[1.12rem] text-[#0f1b2d] truncate">
+                      Avanish Anand Pathak
                     </div>
                     <div className="text-[#5b6f8a] truncate">
                       Test Engineer · GlobalStep
@@ -1373,7 +1373,7 @@ export default function TestRigPortfolio() {
               <span className="truncate">
                 PORTFOLIO · PROCEDURAL MODEL · 1 CONTROLLER · 5 SECTIONS
               </span>
-              <span className="shrink-0 ml-2">AVI PATHAK · 2026 //////</span>
+              <span className="shrink-0 ml-2">AVANISH ANAND PATHAK · 2026 //////</span>
             </div>
           </footer>
         </div>

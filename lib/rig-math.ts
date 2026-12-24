@@ -117,11 +117,11 @@ export const SECTIONS: Record<SectionId, SectionContent> = {
     detailLine:
       'Procedural controller test rig. Scrub the 30s timeline or select any assembly.',
     panelBody:
-      'Avanish Anand Pathak (Avi Pathak) — Test Engineer at GlobalStep with hands-on experience in functionality, regression, and cross-platform cloud gaming QA using TestRail and Jira, complemented by full-stack MERN, Python, and FastAPI skills.',
+      'Avanish Anand Pathak — Test Engineer at GlobalStep with hands-on experience in functionality, regression, and cross-platform cloud gaming QA using TestRail and Jira, complemented by full-stack MERN, Python, and FastAPI skills.',
     labels: [
       {
         id: 'lbl-hero-1',
-        title: 'AVI PATHAK',
+        title: 'AVANISH ANAND PATHAK',
         sub: 'TEST ENGINEER · FULL-STACK DEV',
         anchorKey: 'bodyCenter',
         screenOffset: [-150, -95],
@@ -172,8 +172,8 @@ export const SECTIONS: Record<SectionId, SectionContent> = {
     labels: [
       {
         id: 'lbl-about-1',
-        title: 'AVI PATHAK',
-        sub: 'AVANISH ANAND PATHAK',
+        title: 'AVANISH ANAND PATHAK',
+        sub: 'TEST ENGINEER · B.TECH CS',
         anchorKey: 'topShell',
         screenOffset: [-155, -90],
       },
